@@ -1,0 +1,39 @@
+{
+  "name": "sre-runbook-agent-skills",
+  "owner": {
+    "name": "medzin",
+    "url": "https://github.com/medzin"
+  },
+  "plugins": [
+    {
+      "name": "sre-runbook-agent-skills",
+      "source": "./",
+      "description": "Portable SRE runbook skills for authoring, reviewing, and safely executing operational runbooks.",
+      "version": "0.1.0",
+      "author": {
+        "name": "medzin",
+        "url": "https://github.com/medzin"
+      },
+      "homepage": "https://github.com/medzin/sre-runbook-agent-skills",
+      "repository": "https://github.com/medzin/sre-runbook-agent-skills",
+      "license": "MIT",
+      "keywords": [
+        "sre",
+        "runbooks",
+        "incident-response",
+        "on-call",
+        "operations",
+        "skills"
+      ],
+      "category": "devops",
+      "tags": [
+        "sre",
+        "runbooks",
+        "incident-response",
+        "on-call",
+        "operations"
+      ],
+      "strict": true
+    }
+  ]
+}

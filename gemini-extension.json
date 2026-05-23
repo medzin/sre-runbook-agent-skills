@@ -1,0 +1,5 @@
+{
+  "name": "sre-runbook-agent-skills",
+  "version": "0.1.0",
+  "description": "Portable SRE runbook skills for authoring, reviewing, and safely executing operational runbooks."
+}

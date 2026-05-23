@@ -1,0 +1,36 @@
+{
+  "name": "sre-runbook-agent-skills",
+  "version": "0.1.0",
+  "description": "Portable SRE runbook skills for authoring, reviewing, and safely executing operational runbooks.",
+  "author": {
+    "name": "medzin",
+    "url": "https://github.com/medzin"
+  },
+  "homepage": "https://github.com/medzin/sre-runbook-agent-skills",
+  "repository": "https://github.com/medzin/sre-runbook-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "sre",
+    "runbooks",
+    "incident-response",
+    "on-call",
+    "operations",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SRE Runbook Agent Skills",
+    "shortDescription": "Author, review, and safely execute SRE runbooks.",
+    "longDescription": "Portable SRE runbook skills for creating execution-focused runbooks, reviewing them from a clean-context perspective, and walking through operational procedures with evidence capture and approval gates.",
+    "developerName": "medzin",
+    "category": "DevOps",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/medzin/sre-runbook-agent-skills",
+    "defaultPrompt": [
+      "Use SRE Runbook Agent Skills to create a production runbook for alert <ALERT_NAME>.",
+      "Use SRE Runbook Agent Skills to review this runbook for hidden assumptions and unsafe steps.",
+      "Use SRE Runbook Agent Skills to execute this runbook one step at a time and stop before risky actions."
+    ],
+    "brandColor": "#10A37F"
+  }
+}

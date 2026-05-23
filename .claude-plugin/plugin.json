@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sre-runbook-agent-skills",
+  "displayName": "SRE Runbook Agent Skills",
+  "description": "Portable SRE runbook skills for authoring, reviewing, and safely executing operational runbooks.",
+  "version": "0.1.0",
+  "author": {
+    "name": "medzin",
+    "url": "https://github.com/medzin"
+  },
+  "homepage": "https://github.com/medzin/sre-runbook-agent-skills",
+  "repository": "https://github.com/medzin/sre-runbook-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "sre",
+    "runbooks",
+    "incident-response",
+    "on-call",
+    "operations",
+    "skills"
+  ],
+  "skills": "./skills/"
+}

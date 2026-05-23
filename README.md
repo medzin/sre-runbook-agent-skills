@@ -26,7 +26,39 @@ The practices in these skills are inspired by Google SRE practices and aligned w
 
 ## Installation
 
-Compatible tools generally discover skills as directories containing `SKILL.md`.
+Install from your agent's plugin, marketplace, or extension browser when available. This repository includes the manifests those tools use to discover the skills.
+
+### Install as a plugin or extension
+
+Codex:
+
+```sh
+codex
+/plugins
+```
+
+Search for `sre-runbook-agent-skills` in the plugin browser and install it.
+
+Claude Code:
+
+```sh
+/plugin marketplace add medzin/sre-runbook-agent-skills
+/plugin install sre-runbook-agent-skills@sre-runbook-agent-skills
+```
+
+Run these commands inside Claude Code.
+
+Gemini CLI:
+
+```sh
+gemini extensions install https://github.com/medzin/sre-runbook-agent-skills
+```
+
+Run this command in your terminal.
+
+### Manual skill install
+
+Use this only when your tool does not support plugin or extension discovery. Compatible tools generally discover skills as directories containing `SKILL.md`.
 
 Project-local install:
 
