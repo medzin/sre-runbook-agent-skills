@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: mdformat
+        name: Format Markdown with mdformat
+        entry: uvx --with mdformat-frontmatter mdformat --extensions frontmatter
+        language: system
+        types: [markdown]
+      - id: validate-agent-skills
+        name: Validate Agent Skills
+        entry: python3 scripts/validate-skills.py
+        language: system
+        pass_filenames: false
